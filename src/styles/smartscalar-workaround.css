@@ -5,7 +5,8 @@
   text-align: left;
 }
 
-.smartscalar [data-testid="scalar-period"] {
+.smartscalar [data-testid="scalar-period"],
+.smartscalar span:has(> [data-testid="scalar-period"]) {
   display: none !important;
 }
 

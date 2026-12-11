@@ -19,7 +19,7 @@ export const ProductCard = ({ product }: Props) => {
   const [site] = useAtom(siteAtom)
   const image = product.imageUrl ?? "/assets/mock-t-shirt.webp"
 
-  const questionHeight = site === "stitch" ? 45 : 80
+  const questionHeight = site === "stitch" ? 45 : site === "pug" ? 90 : 80
   const truncateLength = site === "pug" ? 100 : 50
 
   return (
