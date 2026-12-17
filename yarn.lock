@@ -864,10 +864,10 @@
   resolved "https://registry.yarnpkg.com/@mantine/hooks/-/hooks-7.17.8.tgz#8ac109a848236371c9da2a44261de7cb45330db4"
   integrity sha512-96qygbkTjRhdkzd5HDU8fMziemN/h758/EwrFu7TlWrEP10Vw076u+Ap/sG6OT4RGPZYYoHrTlT+mkCZblWHuw==
 
-"@metabase/embedding-sdk-react@^0.65.0":
-  version "0.65.1"
-  resolved "https://registry.yarnpkg.com/@metabase/embedding-sdk-react/-/embedding-sdk-react-0.65.1.tgz#5bb274f9e54911c0d8ae35b6381bd72ed38d8641"
-  integrity sha512-+ZhPn9opJpHoxCnK2ET8WzG4L0T0bd1esGjfyjwXZmwzR8/2Jy4Lr1T6U8EFWNK/Q70fv1CH0KXabCrKSu2Emg==
+"@metabase/embedding-sdk-react@^0.66.0":
+  version "0.66.0"
+  resolved "https://registry.yarnpkg.com/@metabase/embedding-sdk-react/-/embedding-sdk-react-0.66.0.tgz#dbc7c78af15e3abd9047f7828df64fcf12467c5e"
+  integrity sha512-8MCYXaaa2MkjWR9xGlwhD7JPaJZcRkVSQmfOg0Cj3PQ3vxc0CKv3gEgv/Nu5V69yPmeCqPLzpL9dtxi+q0/0RQ==
 
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
