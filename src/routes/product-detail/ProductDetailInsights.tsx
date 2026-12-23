@@ -48,7 +48,7 @@ export const ProductDetailInsights = (props: Props) => {
         <RemountOnSiteChange>
           <StaticQuestion
             questionId="8emcAd9TTrPoHLuaFaUh0"
-            height={70}
+            height={90}
             initialSqlParameters={{ product_id: props.productId }}
           />
         </RemountOnSiteChange>
